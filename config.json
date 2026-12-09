@@ -1,0 +1,14 @@
+{
+  "primary_market": "India",
+  "exchanges": [
+    "NSE",
+    "BSE"
+  ],
+  "global_markets_status": "not_connected",
+  "starting_paper_equity": 400.0,
+  "risk_per_trade_pct": 0.5,
+  "daily_loss_limit_pct": 1.5,
+  "max_open_positions": 3,
+  "reward_risk": 2.0,
+  "live_trading_enabled": false
+}
